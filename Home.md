@@ -5,3 +5,5 @@ Welcome to the notes wiki!
 Acquire::http::Proxy "http://127.0.0.1:8444";
 Acquire::https::Proxy "http://127.0.0.1:8444";
 ```
+- docker代理
+vi /etc/default/docker
