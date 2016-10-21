@@ -1,3 +1,5 @@
+[基于原型的JavaScript面向对象编程](http://www.maxzhang.com/2013/09/%E5%9F%BA%E4%BA%8E%E5%8E%9F%E5%9E%8B%E7%9A%84JavaScript%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/)
+
 #### 使用new操作符实例化对象的原型链
 - **_proto是理解原型链的关键对象，每一个使用new操作符实例化的对象和函数对象都包含一个proto_属性，它是构造函数“prototype”属性的引用**，先看一段代码：
 ```javascript
